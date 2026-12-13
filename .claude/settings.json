@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "modelSettings": {
+    "claude-haiku-5-5": {
+      "effortLevel": "medium",
+      "autoCompactWindow": 100000
+    }
+  },
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/*)",
+      "Bash(scripts/check.sh)",
+      "Write(./data/raw_findings/**)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Edit(~/.claude/projects/**)",
+      "Edit(~/.claude/history.jsonl)",
+      "Edit(~/.gemini/**)",
+      "Edit(~/.t3/userdata/**)"
+    ]
+  }
+}

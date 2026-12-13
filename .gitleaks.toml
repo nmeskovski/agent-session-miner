@@ -1,0 +1,3 @@
+# Secret scanning: gitleaks' default rules. Never allowlist a real key; rotate it.
+[extend]
+useDefault = true

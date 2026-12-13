@@ -1,0 +1,12 @@
+data/
+reports/
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+.claude/worktrees/
+__pycache__/
+.venv/
+.ruff_cache/
+.DS_Store

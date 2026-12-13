@@ -1,0 +1,18 @@
+[project]
+name = "past-session-analysis"
+version = "0.1.0"
+requires-python = ">=3.13"
+
+[tool.ruff]
+line-length = 110
+src = ["scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4", "RET", "PTH", "ERA", "RUF", "C901", "PLR0913"]
+ignore = ["E501", "RUF001"]
+
+[tool.pyright]
+include = ["scripts", "tests", ".claude/hooks"]
+extraPaths = ["scripts"]
+typeCheckingMode = "standard"
+reportUnnecessaryTypeIgnoreComment = "error"
